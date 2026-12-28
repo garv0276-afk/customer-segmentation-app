@@ -2,7 +2,8 @@
 
 An unsupervised machine learning web application that groups retail customers into actionable behavioral segments using **K-Means Clustering** and visualizes them in an interactive **3D PCA** space.
 
-🔗 **Live App:** [Open 3D Customer Segmentation Explorer](YOUR_LIVE_APP_URL)
+🔗 **Live App:** [Open 3D Customer Segmentation Explorer]
+https://customer-segmentation-app-cqns7e2tkfabyuz9erkte4.streamlit.app
 
 ---
 
