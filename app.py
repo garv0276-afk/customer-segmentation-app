@@ -25,6 +25,14 @@ st.markdown("""
         padding: 1rem 1.2rem;
         border-radius: 12px;
     }
+        div[data-testid="stMetric"] label,
+    div[data-testid="stMetric"] [data-testid="stMetricLabel"] p {
+        color: #94A3B8 !important;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+        color: #F8FAFC !important;
+    }
+
 </style>
 <div class="hero-box">
     <p class="hero-title">🧬 Customer Segmentation & Persona Intelligence</p>
